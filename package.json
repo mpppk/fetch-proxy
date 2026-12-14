@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "defuddle": "^0.19.2",
-    "hono": "^4.13.1",
+    "hono": "^5.0.0",
     "linkedom": "^0.18.13"
   },
   "devDependencies": {
